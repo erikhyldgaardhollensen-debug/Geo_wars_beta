@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GeoWars</title>
+<meta name="description" content="A two-player geography duel: hide a country, ask questions, find theirs first.">
+<meta name="theme-color" content="#17233f">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/sofia-sans-extra-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body data-screen="menu">
+<header id="bar" hidden></header>
+<div id="mapbox">
+  <canvas id="map" role="img" aria-label="World map. Every country can also be found with the search box."></canvas>
+  <div id="tip" hidden></div>
+  <div id="maptools">
+    <button type="button" data-z="in" aria-label="Zoom in">+</button>
+    <button type="button" data-z="out" aria-label="Zoom out">−</button>
+    <button type="button" data-z="fit" aria-label="Fit map to view"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+  </div>
+</div>
+<main id="panel"></main>
+<div id="toasts" role="status" aria-live="polite"></div>
+<noscript>GeoWars needs JavaScript to run.</noscript>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
